@@ -1,0 +1,112 @@
+.main-text,.main-text p{
+    padding-left:0;
+    text-align:center
+
+}
+.main-text{
+    position:absolute;
+    top:0;
+    width:100%;
+    color:#fff;
+    padding-top:260px
+}
+.main-text p{
+    font-family:DNFForgedBlade!important
+}
+.main-text1:after{
+    
+}
+.main-text .main-text2:after{
+    content: url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj65KJsZlwBFbZQPUOlaGobpW16_SYfno7Jb1QYNetKBmm04IZNtxXNDbefsiHwQF1oV1LNM9F1P34Rt80FqZ4TSehyphenhyphenIRZ6H-dSpfZWBGbZ0oihVOTfQbXmixExtzljFfnRDMuIdXfskZMGQqPc4-63OOXWCLMZlWzDNUBFF8mIlT8rWZwk-jGyH7vE7-Au/s16000/%EC%98%A4%EB%A6%AC%EC%A7%84%EB%A1%9C%EA%B3%A0.webp");
+    font-size: 51px;
+    text-shadow: #C38B61 1px 1px, #000 0px 0px, #000 1px 1px, #000 2px 2px, #000 3px 3px, #C38B61 4px 4px, #000 5px 5px;
+    color: #FAECC5;
+filter: brightness(1.2) contrast(1.1) saturate(1.0) drop-shadow(1px 2px 10px #000);
+}
+
+@keyframes neon-flicker{
+    0%{
+        text-shadow:0 0 10px rgba(102,37,.7),0 0 20px rgba(102,37,.7),0 0 30px rgba(102,37,.7)
+    }
+    100%{
+        text-shadow:0 0 20px rgba(102,37,.7),0 0 30px rgba(102,37,.7),0 0 40px rgba(102,37,.7)
+    }
+}
+
+.main-date {
+margin-top:0px;
+}
+
+.main-date span{
+
+    font-size:38px;
+    color:#fff;
+
+    word-break:keep-all;
+    word-wrap:break-word;
+
+   font-weight:bold;
+filter: drop-shadow(1px 1px 1px #000);
+
+}
+.section-promotion{
+    top:0;
+}
+.section-promotion .section-promotion__list{
+    height:700px!important
+}
+
+.section-promotion .section-promotion__list li{
+ top:-100px;
+}
+@media screen and (max-width:1024px){
+.main-text,.main-text p{
+
+}
+    .main-text{
+        padding-top:0px !important;
+    }
+.main-text1 {
+
+}
+	.main-text1:after{
+	font-size:20px;	
+}
+    .main-text .main-text2:after {
+    position: absolute;
+left: 50%;
+top: 50%;
+transform: translate(-50%, -50%);
+zoom: 40%;
+font-size: 50px;
+}
+
+.main-date {
+padding-top:120px
+}
+	.main-date span{
+font-size:15px;
+}
+    .section-promotion .section-promotion__list{
+        height:215px!important
+    }
+.section-promotion .section-promotion__list li{
+top:0px;
+}
+    .section-promotion{
+       top: 0 !important;
+        padding-top: 90px !important;
+    }
+    #showsidebar1 img,#showsidebar2 img ,#showsidebar3 img{
+        height:100px!important
+    }
+	#showsidebar3{
+        bottom:36%!important
+    }
+    #showsidebar2{
+        bottom:22%!important
+    }
+    #showsidebar1{
+        bottom:8%!important
+    }
+}
